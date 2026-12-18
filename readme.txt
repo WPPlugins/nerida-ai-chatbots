@@ -140,3 +140,12 @@ No telemetry is sent to Nerida Group. Aggregate model and token statistics are s
 == Source and licensing ==
 
 Source is included in PHP, JavaScript and CSS; GPLv2 or later (LICENSE.txt). Icon attributions are in assets/FONT-AWESOME-LICENSE.txt and assets/brands/NOTICE.txt. Brand marks identify integrations and do not imply endorsement. Instrument Sans and Instrument Serif are licensed under SIL OFL 1.1. The bundled WOFF2 files and corresponding license texts are in assets/fonts.
+
+== Screenshots ==
+
+1. Manage your AI chatbots from a unified dashboard.
+2. Customize your chatbot with an interactive live preview.
+3. Connect multiple AI providers and configure your preferred models.
+
+
+
