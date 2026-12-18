@@ -1,0 +1,1 @@
+Instrument Sans variable (400–700) and Instrument Serif regular are bundled from the publisher-supplied WOFF2 files, unchanged. See the accompanying SIL OFL 1.1 license texts. No network request is needed.
